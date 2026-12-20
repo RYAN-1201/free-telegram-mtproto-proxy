@@ -8,7 +8,7 @@
 免费 TG 代理 / 电报代理，使用 Telegram 内置的 MTProto 代理即可连接，无需安装额外客户端。</p>
 
 <p>
-  <a href="https://t.me/proxy?server=tg.fengl.xyz&port=30443&secret=ee1d298f6ced10b348adf66c74a5c7ca8d7777772e636c6f7564666c6172652e636f6d"><img src="https://img.shields.io/badge/✈️_一键连接-Connect_in_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="一键连接 Telegram 代理"></a>
+  <a href="https://t.me/proxy?server=tg.fengl.xyz&port=30443&secret=ee1d298f6ced10b348adf66c74a5c7ca8d7777772e636c6f7564666c6172652e636f6d"><img src="https://img.shields.io/badge/一键连接-Connect_in_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="一键连接 Telegram 代理"></a>
   <a href="https://t.me/fengl_blog"><img src="https://img.shields.io/badge/Telegram_频道-@fengl__blog-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 频道 @fengl_blog"></a>
 </p>
 
@@ -35,7 +35,7 @@
 
 <div align="center">
 
-<a href="https://t.me/proxy?server=tg.fengl.xyz&port=30443&secret=ee1d298f6ced10b348adf66c74a5c7ca8d7777772e636c6f7564666c6172652e636f6d"><img src="https://img.shields.io/badge/👉_点击这里连接代理-Tap_to_Connect-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="点击连接代理"></a>
+<a href="https://t.me/proxy?server=tg.fengl.xyz&port=30443&secret=ee1d298f6ced10b348adf66c74a5c7ca8d7777772e636c6f7564666c6172652e636f6d"><img src="https://img.shields.io/badge/点击这里连接代理-Tap_to_Connect-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="点击连接代理"></a>
 
 </div>
 
@@ -137,9 +137,9 @@ FakeTLS 是 MTProto 代理的一种模式，密钥以 `ee` 开头。它让代理
 - 📝 访问个人博客 [**blog.fengl.xyz**](https://blog.fengl.xyz)
 
 <p align="center">
-  <a href="https://github.com/RYAN-1201/free-telegram-mtproto-proxy"><img src="https://img.shields.io/badge/⭐_Star_this_repo-FBBF24?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo"></a>
-  <a href="https://t.me/fengl_blog"><img src="https://img.shields.io/badge/📣_关注频道-@fengl__blog-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="关注频道 @fengl_blog"></a>
-  <a href="https://blog.fengl.xyz"><img src="https://img.shields.io/badge/📝_个人博客-blog.fengl.xyz-111827?style=for-the-badge&logo=rss&logoColor=white" alt="个人博客 blog.fengl.xyz"></a>
+  <a href="https://github.com/RYAN-1201/free-telegram-mtproto-proxy"><img src="https://img.shields.io/badge/Star_this_repo-FBBF24?style=for-the-badge&logo=github&logoColor=black" alt="Star this repo"></a>
+  <a href="https://t.me/fengl_blog"><img src="https://img.shields.io/badge/关注频道-@fengl__blog-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="关注频道 @fengl_blog"></a>
+  <a href="https://blog.fengl.xyz"><img src="https://img.shields.io/badge/个人博客-blog.fengl.xyz-111827?style=for-the-badge&logo=rss&logoColor=white" alt="个人博客 blog.fengl.xyz"></a>
 </p>
 
 ---
